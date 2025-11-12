@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Form and localStorage Demo</title>
+</head>
+
+<body>
+    <header>
+        <h1>HTML5 Form and localStorage Example</h1>
+    </header>
+
+    <main>
+        <section id="form-section">
+            <h2>Submit Your Details</h2>
+            <form id="user-form">
+                <div>
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <br>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <br>
+                <div>
+                    <label for="birthdate">Birth Date:</label>
+                    <input type="date" id="birthdate" name="birthdate" required>
+                </div>
+                <br>
+                <div>
+                    <label for="website">Website:</label>
+                    <input type="url" id="website" name="website">
+                </div>
+                <br>
+                <div>
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" min="1" max="120">
+                </div>
+                <br>
+                <div>
+                    <label for="color">Favorite Color:</label>
+                    <input type="color" id="color" name="color">
+                </div>
+                <br>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <section id="display-section">
+            <h2>Stored Data</h2>
+            <p id="stored-data" data-info="User data will be displayed here after form submission."></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Example Webpage</p>
+    </footer>
+
+
+</body>
+
+</html>

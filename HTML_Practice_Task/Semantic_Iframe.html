@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webpage with Semantic HTML and Media</title>
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to My Webpage</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#media">Media</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h2>Home</h2>
+            <p>Welcome to the homepage of this example site. Explore the sections to learn more.</p>
+        </section>
+
+        <section id="about">
+            <h2>About</h2>
+            <p>This webpage is structured using semantic HTML elements to ensure better accessibility and SEO.</p>
+        </section>
+
+        <section id="media">
+            <h2>Media</h2>
+
+            <article>
+                <h3>Audio</h3>
+                <audio controls>
+                    <source src="audio-file.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </article>
+
+            <article>
+                <h3>Video</h3>
+                <video width="320" height="240" controls>
+                    <source src="video-file.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </article>
+
+            <article>
+                <h3>YouTube Video</h3>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0"
+                    allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>If you have any questions, feel free to <a href="mailto:someone@example.com">contact us via email</a>.
+            </p>
+        </section>
+        <p>&copy; 2024 My Webpage. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
